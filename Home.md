@@ -2,7 +2,7 @@
 
 BlaBlaBlocks Slider Block is a WordPress plugin built specifically for the Block Editor, allowing you to create responsive sliders effortlessly.
 
-## What makes BlaBlaBlocks Slider Block special?
+## Why BlaBlaBlocks Slider?
 - _Accessible_ - WCAG-compliant with ARIA roles, keyboard nav & screen-reader support.
 - _Responsive_ - auto-adjusts slides and layout for any screen size.
 - _Ready-to-use Templates_ - ship with multiple prebuilt layouts you can insert and customize.
