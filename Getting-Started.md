@@ -1,18 +1,26 @@
-![Blablablocks Slider Block](https://ps.w.org/blablablocks-slider-block/assets/banner-1544x500.png?rev=3334725)
+## Introduction
 
-BlaBlaBlocks Slider Block is a WordPress plugin built specifically for the Block Editor, allowing you to create responsive sliders effortlessly.
+The Blablablocks Slider Block is a powerful yet simple block for creating sliders and carousels directly inside the WordPress Block Editor (Gutenberg). It’s built with the philosophy of staying close to WordPress core so if you already know how to use blocks, you’ll feel right at home. With it, you can:
 
-## What makes BlaBlaBlocks Slider Block special?
-- _Accessible_ - WCAG-compliant with ARIA roles, keyboard nav & screen-reader support.
-- _Responsive_ - auto-adjusts slides and layout for any screen size.
-- _Ready-to-use Templates_ - ship with multiple prebuilt layouts you can insert and customize.
-- _Editor Compatibility_ - fully integrated with the Block Editor’s UI and server-side rendering pipeline.
+* Create sliders or carousels using any core or third-party blocks.
+* Start from ready-made patterns or blank structures.
+* Fully control design and responsive behavior without leaving the editor.
 
-## Open Source and Free
-The BlaBlaBlocks Slider Block is `open source`. Not only is it `free` to use, but you are also welcome to collaborate and contribute to its development.
+## Key Features
 
-**WordPress Repo** https://wordpress.org/plugins/blablablocks-slider-block/
+* Native Block Editor Experience - No separate interface to learn.
+* Works with Any Block – Core, custom, or third-party blocks.
+* Design Patterns – Quick-start layouts to save time.
+* Variations – Pre-structured blank sliders for flexibility.
+* Full Scratch Build – Create your own from zero.
+* Design Controls – Adjust spacing, colors, alignment, etc.
+* Responsive Options – Control how sliders behave on different screen sizes.
 
-**Join Discussion:** https://github.com/lubusIN/blablablocks-slider-block/discussions
+## Installation
 
-**Report Issues:** https://github.com/lubusIN/blablablocks-slider-block/issues
+https://github.com/user-attachments/assets/8910e997-ab50-4c92-80cb-16a84b516956
+
+1. Go to Plugins → Add New in your WordPress dashboard.
+2. Search for Blablablocks Slider Block.
+3. Click Install Now and then Activate.
+
