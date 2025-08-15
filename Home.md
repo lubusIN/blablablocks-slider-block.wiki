@@ -9,7 +9,7 @@ BlaBlaBlocks Slider Block is a WordPress plugin built specifically for the Block
 - _Editor Compatibility_ - fully integrated with the Block Editor’s UI and server-side rendering pipeline.
 
 ## Open Source and Free
-The BlaBlaBlocks Slider Block is `open source`. Not only is it `free` to use, but you are also welcome to collaborate and contribute to its development.
+The BlaBlaBlocks Slider Block is open source. Not only is it free to use, but you are also welcome to collaborate and contribute to its development.
 
 **WordPress Repo** https://wordpress.org/plugins/blablablocks-slider-block/
 
