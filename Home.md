@@ -13,6 +13,4 @@ The BlaBlaBlocks Slider Block is `open source`. Not only is it `free` to use, bu
 
 **WordPress Repo** https://wordpress.org/plugins/blablablocks-slider-block/
 
-**Join Discussion:** https://github.com/lubusIN/blablablocks-slider-block/discussions
-
-**Report Issues:** https://github.com/lubusIN/blablablocks-slider-block/issues
+💬[Join Discussion](https://github.com/lubusIN/blablablocks-slider-block/discussions) | 🗒️[Report Issues](https://github.com/lubusIN/blablablocks-slider-block/issues)
