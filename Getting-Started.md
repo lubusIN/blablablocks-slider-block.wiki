@@ -20,7 +20,13 @@ The Blablablocks Slider Block is a powerful yet simple block for creating slider
 
 https://github.com/user-attachments/assets/8910e997-ab50-4c92-80cb-16a84b516956
 
+### Automatic
 1. Go to Plugins → Add New in your WordPress dashboard.
 2. Search for Blablablocks Slider Block.
 3. Click Install Now and then Activate.
 
+### Manual
+1. [Download](https://github.com/lubusIN/blablablocks-slider-block/releases) latest release from GitHub
+2. Visit `Plugins → Add New`
+3. Upload `blablablocks-slider-block.zip` file
+4. Activate `BlaBlaBlocks Slider Block` from the plugins page
