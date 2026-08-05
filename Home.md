@@ -1,4 +1,4 @@
-![Blablablocks Slider Block](https://ps.w.org/blablablocks-slider-block/assets/banner-1544x500.png?rev=3334725)
+![Blablablocks Slider Block](https://ps.w.org/blablablocks-slider-block/assets/banner-1544x500.png)
 
 BlaBlaBlocks Slider Block is a WordPress plugin built specifically for the Block Editor, allowing you to create responsive sliders effortlessly.
 
